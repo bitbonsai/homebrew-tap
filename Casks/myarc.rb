@@ -2,8 +2,7 @@ cask "myarc" do
   version "2026.11.27"
   sha256 "01e13c36f3f231a19a47d4395f02919d9d273e4e9cd47c27fccc02c544aa6c5b"
 
-  url "https://github.com/bitbonsai/myarc/releases/download/v#{version}/myArc-#{version}-arm64.dmg",
-      verified: "github.com/bitbonsai/myarc/"
+  url "https://github.com/bitbonsai/myarc/releases/download/v#{version}/myArc-#{version}-arm64.dmg"
   name "myArc"
   desc "Arc-style browser on Chromium with Spaces, pinned tabs, and local workspaces"
   homepage "https://myarc.dev/"
