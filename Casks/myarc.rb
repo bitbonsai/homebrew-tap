@@ -19,6 +19,11 @@ cask "myarc" do
   app "myArc.app"
   binary "#{appdir}/myArc.app/Contents/Helpers/myarc"
 
+  caveats <<~EOS
+    To let coding agents (Claude Code, Codex, Antigravity, Pi) drive myArc:
+      myarc skill install
+  EOS
+
   uninstall quit: "dev.myarc.browser"
 
   zap trash: [
