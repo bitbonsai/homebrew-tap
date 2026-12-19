@@ -1,6 +1,6 @@
 cask "myarc" do
-  version "2026.12.19"
-  sha256 "b6483de1ca80f918b76c6326aa62c74becb06aa4ac76eaaaf27b2200cb7b1256"
+  version "2026.12.19.1"
+  sha256 "a1b7a20ac4904a0fc4fa9f65724737ea22f172fa74da4abcbd77c396da97c5d4"
 
   url "https://github.com/bitbonsai/myarc/releases/download/v#{version}/myArc-#{version}-arm64.dmg"
   name "myArc"
